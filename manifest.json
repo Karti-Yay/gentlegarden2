@@ -1,0 +1,8 @@
+{
+  "name": "Gentle Garden",
+  "description": "Animated flowers swaying at the bottom of your chats, with petals and sparkles drifting down. Pairs with the Gentle Garden (Plugin) theme.",
+  "authors": [{ "name": "Karti-Yay" }],
+  "main": "index.js",
+  "hash": "58c741448831d49d0b4dde8b82ebe25601bdd2f8cfcbf4c9f6c544a18d4f875d",
+  "vendetta": {}
+}

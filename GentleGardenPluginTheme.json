@@ -1,0 +1,178 @@
+{
+  "name": "Gentle Garden (Plugin)",
+  "description": "Soft blush, sage and lavender theme made to pair with the Gentle Garden plugin (the plugin draws the animated flowers).",
+  "authors": [
+    {
+      "name": "You",
+      "id": "0"
+    }
+  ],
+  "spec": 2,
+  "semanticColors": {
+    "TEXT_NORMAL": [
+      "#FBEAF3",
+      "#6B3A55"
+    ],
+    "TEXT_MUTED": [
+      "#CBA3BE",
+      "#9C7390"
+    ],
+    "TEXT_LINK": [
+      "#F5A3CC",
+      "#C9588F"
+    ],
+    "TEXT_BRAND": [
+      "#F5A3CC",
+      "#C9588F"
+    ],
+    "HEADER_PRIMARY": [
+      "#FFF3F9",
+      "#5A2D47"
+    ],
+    "HEADER_SECONDARY": [
+      "#DDB8D0",
+      "#8C5F7E"
+    ],
+    "INTERACTIVE_NORMAL": [
+      "#E6BFD7",
+      "#9A6A8A"
+    ],
+    "INTERACTIVE_HOVER": [
+      "#FFD9EC",
+      "#C9588F"
+    ],
+    "INTERACTIVE_ACTIVE": [
+      "#FFFFFF",
+      "#D9669F"
+    ],
+    "INTERACTIVE_MUTED": [
+      "#7C5A71",
+      "#D2B3C6"
+    ],
+    "BACKGROUND_PRIMARY": [
+      "#2A1A28",
+      "#FFF7FB"
+    ],
+    "CHAT_BACKGROUND": [
+      "#2A1A28",
+      "#FFF7FB"
+    ],
+    "BACKGROUND_SECONDARY": [
+      "#34202F",
+      "#FFEAF3"
+    ],
+    "BACKGROUND_SECONDARY_ALT": [
+      "#3B2434",
+      "#FFE2EE"
+    ],
+    "BACKGROUND_TERTIARY": [
+      "#24141F",
+      "#FBDDEB"
+    ],
+    "BACKGROUND_ACCENT": [
+      "#523650",
+      "#F6C9DE"
+    ],
+    "BACKGROUND_FLOATING": [
+      "#3B2434",
+      "#FFF1F7"
+    ],
+    "BACKGROUND_NESTED_FLOATING": [
+      "#46293E",
+      "#FFE6F1"
+    ],
+    "BACKGROUND_MOBILE_PRIMARY": [
+      "#2A1A28",
+      "#FFF7FB"
+    ],
+    "BACKGROUND_MOBILE_SECONDARY": [
+      "#34202F",
+      "#FFEAF3"
+    ],
+    "BACKGROUND_MODIFIER_HOVER": [
+      "#F5A3CC1F",
+      "#D9669F1A"
+    ],
+    "BACKGROUND_MODIFIER_ACTIVE": [
+      "#F5A3CC33",
+      "#D9669F2B"
+    ],
+    "BACKGROUND_MODIFIER_SELECTED": [
+      "#F5A3CC3D",
+      "#D9669F33"
+    ],
+    "BACKGROUND_MODIFIER_ACCENT": [
+      "#F5A3CC4D",
+      "#D9669F40"
+    ],
+    "CHANNELTEXTAREA_BACKGROUND": [
+      "#4A2D43",
+      "#FFFFFF"
+    ],
+    "CHANNELS_DEFAULT": [
+      "#CBA3BE",
+      "#9C7390"
+    ],
+    "CHANNEL_ICON": [
+      "#DDB8D0",
+      "#A07090"
+    ],
+    "MENTION_BACKGROUND": [
+      "#F5A3CC33",
+      "#D9669F26"
+    ],
+    "MENTION_FOREGROUND": [
+      "#FFC4E0",
+      "#B8437F"
+    ],
+    "SCROLLBAR_THIN_THUMB": [
+      "#F5A3CC",
+      "#E8A5C6"
+    ],
+    "SCROLLBAR_AUTO_THUMB": [
+      "#F5A3CC",
+      "#E8A5C6"
+    ],
+    "CARD_PRIMARY_BG": [
+      "#3B2434",
+      "#FFFFFF"
+    ],
+    "CARD_SECONDARY_BG": [
+      "#34202F",
+      "#FFF1F7"
+    ],
+    "BORDER_FAINT": [
+      "#F5A3CC22",
+      "#D9669F22"
+    ],
+    "BORDER_STRONG": [
+      "#F5A3CC55",
+      "#D9669F55"
+    ],
+    "STATUS_POSITIVE_BACKGROUND": [
+      "#9BD8B4",
+      "#8CCFA6"
+    ],
+    "STATUS_WARNING_BACKGROUND": [
+      "#FFD98A",
+      "#FFCF70"
+    ],
+    "STATUS_DANGER_BACKGROUND": [
+      "#F27D9A",
+      "#E85C83"
+    ]
+  },
+  "rawColors": {
+    "BRAND_260": "#FFE6F1",
+    "BRAND_300": "#FBC7DE",
+    "BRAND_360": "#F7B0D1",
+    "BRAND_400": "#F29DC5",
+    "BRAND_500": "#E884B6",
+    "BRAND_530": "#DD74A9",
+    "BRAND_560": "#CF6499",
+    "BRAND_600": "#BA5588",
+    "BRAND_630": "#A04873",
+    "BRAND_660": "#853B5F",
+    "BRAND_700": "#6C304E"
+  }
+}
